@@ -1,0 +1,1 @@
+Any emails sent out from local sites will be sent to MailCatcher, accessible at [http://localhost:1080](http://localhost:1080).
