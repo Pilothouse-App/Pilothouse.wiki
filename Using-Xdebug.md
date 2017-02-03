@@ -15,6 +15,11 @@ Toggle Xdebug Off
 javascript:(function(){document.cookie='xdebug=;path=/;';})()
 ```
 
+Using query parameters. Simply append this to your URL and xDebug will be used:
+```
+?xdebug=on
+```
+
 To run a WP-CLI command with Xdebug enabled, add the `--xdebug` flag to your command:
 ```
 wp command-to-run --xdebug
