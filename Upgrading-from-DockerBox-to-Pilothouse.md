@@ -1,6 +1,6 @@
 Due to the name change from DockerBox to Pilothouse (#30, #44) a number of things have changed that will require action on your part to keep from losing data. Of most concern is the MySQL data, which will be lost due to the container name changing. Follow the following steps to backup your MySQL databases, upgrade to Pilothouse, and import the backed up data.
 
-1. Make sure you are using Docker 1.13 or higher.
+1. Make sure you are using Docker 1.13 or higher, and that you are on a commit prior to the one in which I renamed everything. Running `git checkout a0f282bfdb0ff3fe8d07771baf792a4a04697590` will put you where you want to be.
 
 2. Start DockerBox if it's not already running  
    `dockerbox up`
@@ -12,7 +12,7 @@ Due to the name change from DockerBox to Pilothouse (#30, #44) a number of thing
    `dockerbox down`
 
 5. Pull the latest changes from GitHub  
-   `git pull --ff`
+   `git checkout master && git pull --ff`
 
 6. If you have a `dockerbox.ini` file, rename it `pilothouse.ini`
 
