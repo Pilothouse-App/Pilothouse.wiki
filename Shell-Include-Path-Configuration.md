@@ -1,8 +1,8 @@
-The `dockerbox` and `wp` commands, located in the project's `bin` directory, need to be added to your shell's include path so that you can run them from anywhere.
+The `pilothouse` and `wp` commands, located in the project's `bin` directory, need to be added to your shell's include path so that you can run them from anywhere.
 
 Unless you've installed an alternate shell, this means you would add the following to your ~/.bash_profile file:
 
-    PATH="${HOME}/dockerbox/bin:$PATH"
+    PATH="${HOME}/pilothouse/bin:$PATH"
 
 Adjust the path to match where you have installed DockerBox, and keep in mind that the file may not yet exist on your system, so you'll need to create it first if that's the case.
 
