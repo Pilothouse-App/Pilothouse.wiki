@@ -5,7 +5,7 @@ Due to the name change from DockerBox to Pilothouse (#30, #44) a number of thing
 2. Start DockerBox if it's not already running  
    `dockerbox up`
 
-3. Export all databases to one file, `mysql.sql`, stored in the DockerBox root directory.  
+3. Export all databases to one file, `mysql.sql`, stored in the DockerBox root directory. Change to the Dockerbox root directory and run the following command:  
    `dockerbox compose exec mysql /usr/bin/mysqldump -u root -proot --all-databases > mysql.sql`
 
 4. Shut down DockerBox  
