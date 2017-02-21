@@ -1,0 +1,1 @@
+If you'd like to customize the constants and configuration that is used for new sites, duplicate the file `config/wordpress/wp-config.php.inc` and name it `wp-config.custom.php.inc`, and place it beside `wp-config.php.inc`. If `wp-config.custom.php.inc` exists, its contents will be used for new sites instead of `wp-config.php.inc`.
