@@ -11,5 +11,6 @@ Here are the locations of the default configuration files, along with the filena
 | PHP-FPM      | /config/php-fpm/        | php-fpm.conf                   | php-fpm.custom.conf           |
 | Xdebug       | /config/php-fpm/        | xdebug.ini                     | xdebug.custom.ini             |
 | SSMTP        | /config/ssmtp/          | ssmtp.conf                     | ssmtp.custom.conf             |
+| WP-CLI       | /config/wp-cli/         | wp-cli.yml                     | wp-cli.custom.yml             |
 
 Remember to restart Pilothouse after making any configuration file changes.
