@@ -9,3 +9,10 @@ To run a WP-CLI command with Xdebug enabled, add the `--xdebug` flag to your com
 ```
 wp command-to-run --flags --xdebug
 ```
+
+To change the PHP version used for the command, add the `--php` flag, specifying the PHP version like so:
+```
+wp command-to-run --flags --php=5.6
+```
+
+The `php` flag can be used along with the `xdebug` flag.
