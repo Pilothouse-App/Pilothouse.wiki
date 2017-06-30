@@ -2,6 +2,6 @@ To connect to a site's database from the host machine, using something like [Seq
 
 - Host: `localhost`
 - Port: `3306`
-- Username: `wordpress`
-- Password: `wordpress`
+- Username: `pilothouse`
+- Password: `pilothouse`
 - Database name (optional): *The name of the local site's directory*
