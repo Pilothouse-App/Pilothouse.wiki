@@ -2,7 +2,7 @@ Pilothouse is moving from Memcached to Redis as the default persistent object ca
 
 If you have existing local sites that were created using Memcached as the object cache backened, you will need to perform the following steps on each of your sites in order to make them work with Redis.
 
-**First, update Pilothouse, then make sure you are using the latest Pilothouse PHP docker images which include the `phpredis` extension by running the following commands:**
+**First, update Pilothouse and make sure you are on the `develop` branch, then make sure you are using the latest Pilothouse PHP docker images which include the `phpredis` extension by running the following commands:**
 
 ```
 pilothouse down
