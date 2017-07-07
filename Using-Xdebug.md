@@ -3,7 +3,7 @@ Configure your IDE with the IDE key `pilothouse`, listening on port `9000`. Make
 
 Xdebug is not enabled by default, for performance reasons. However, you can easily toggle Xdebug on for a specific domain by setting a cookie named `xdebug` with a value of `on` in your browser. Whenever this cookie is present in the request, Xdebug will be enabled.
 
-**There is now an experimental Chrome Extension which provides a button for quickly toggling the Xdebug status: https://github.com/Pilothouse-App/pilothouse-chrome-extensions**
+***There is now an experimental Chrome Extension which provides a button for quickly toggling the Xdebug status:*** https://github.com/Pilothouse-App/pilothouse-chrome-extensions
 
 The following bookmarklets can be added to your favorites bar to quickly add and remove the Xdebug cookie:
 
