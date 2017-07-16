@@ -16,7 +16,7 @@ For example, let's add an ElasticSearch service to our stack. Here is what your 
 version: '2'
 services:
   elasticsearch:
-    image: "elasticsearch:5-alpine"
+    image: "elasticsearch:5.3-alpine"
 ```
 
 This tells Docker to add a new container to the stack based on the ElasticSearch 5 Alpine image. You can then access the ElasticSearch service from any of the other containers by the service name you used in the configuration file, which in this example is simply `elasticsearch`.
