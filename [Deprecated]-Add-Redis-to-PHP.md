@@ -1,3 +1,5 @@
+*Note: This document is now deprecated as Redis is now part of the develop branch.*
+
 In order to add Redis support, we need to modify and create a few files.
 
 First off we need to add a Redis container, we can do so by describing it in our `docker-compose.custom.yml` file in the root of our `pilothouse` directory.
