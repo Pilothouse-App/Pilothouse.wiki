@@ -1,0 +1,22 @@
+First, create a new file in the Pilothouse home directory (`~/.pilothouse`) named `docker-compose.custom.yml`. Anything you add to this file will extend the core docker-compose.yml file. You can use any of the available [docker-compose configuration directives](https://docs.docker.com/compose/compose-file/), and you should familiarize yourself with [the way docker-compose configuration sharing works](https://docs.docker.com/compose/extends/).
+
+The only thing required in the file is the config version, which needs to match the config version currently in use by Pilothouse, which is 2.
+
+```
+version: '2'
+```
+
+After the config version, add any additional container or configuration directives you need.
+
+For example, let's add an Elasticsearch service to our stack. Here is what your docker-compose.custom.yml file would look like:
+
+```
+version: '2'
+services:
+  elasticsearch:
+    image: "elasticsearch:5.3-alpine"
+```
+
+This tells Docker to add a new container to the stack based on the ElasticSearch 5.3 Alpine image. Run `pilothouse restart` to activate the new configuration, and download and start the new container.
+
+You can then access the new container's service from any of the other containers by using the service name from the configuration file, which in this example is simply `elasticsearch`.
