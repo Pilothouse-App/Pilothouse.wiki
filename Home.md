@@ -1,1 +1,1 @@
-Welcome to the dockerbox wiki!
+Welcome to the Pilothouse wiki!
