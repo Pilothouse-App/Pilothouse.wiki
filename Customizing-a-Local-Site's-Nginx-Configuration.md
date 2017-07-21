@@ -1,0 +1,3 @@
+All site's Nginx configurations are generated dynamically for each local site. While you shouldn't normally need to override the auto-generated config, advanced users can if desired.
+
+To do so, create a file named `nginx.conf`, copied from the template in the Pilothouse repo appropriate for the type of site, and place it in the local site's root directory (e.g. outside of the `htdocs` directory), making any desired changes.
