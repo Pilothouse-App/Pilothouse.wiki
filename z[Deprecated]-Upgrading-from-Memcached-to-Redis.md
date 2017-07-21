@@ -1,3 +1,5 @@
+*The following information is no longer relevant if you are on the current version of Pilothouse, and is only being kept around for legacy purposes.*
+
 Pilothouse is moving from Memcached to Redis as the default persistent object cache backend (https://stackoverflow.com/a/11257333).
 
 If you have existing local sites that were created using Memcached as the object cache backened, you will need to perform the following steps on each of your sites in order to make them work with Redis.
