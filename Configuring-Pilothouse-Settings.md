@@ -1,0 +1,1 @@
+If you wish to override any of the Pilothouse default settings, create a file named `config.yml` in the Pilothouse home directory (`~/.pilothouse`). Using the [YAML](https://en.wikipedia.org/wiki/YAML) format, you can change the following parameters:
