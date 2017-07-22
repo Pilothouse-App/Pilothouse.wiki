@@ -1,3 +1,18 @@
-* type
-* hosts
-* wp_uploads_proxy_url
+All site-specific settings are defined in a config.yml file placed in the site's root directory (alongside the `htdocs` directory). This is a [YAML](https://en.wikipedia.org/wiki/YAML) file.
+
+The following settings can be changed:
+* `type`: The type of site (`laravel`, `php`, or `wordpress`). Normally this parameter is auto-detected and should need to be changed, but you can set it here if you need to.
+* `hosts`: The hosts that should resolve to this local site. Note that this is an array, so format accordingly. You can add as many hosts as needed, for instance for a WordPress multisite install with multiple subsites. Note that wildcard characters are not supported; all entries need to be valid hosts file entries.
+* `wp_uploads_proxy_url`: If you want your local WordPress uploads directory to be proxied to a live site for files that do not exist locally, set the live site's URL here.
+
+Here is an example config.yml file for a WordPress multisite with multiple hosts and uploads proxied from a live site:
+```
+type: wordpress
+hosts:
+- sitename.dev
+- subsite1.sitename.dev
+- subsite2.sitename.dev
+wp_uploads_proxy_url: http://livesite.com
+```
+
+Note that it is not required that there be a config.yml file present in a site's root directory. If none is present, the type of site (Laravel, WordPress, etc.) will be auto-detected from the files that are present, and the correct Nginx configuration used. The site directory + `.dev` will be used as the domain name; i.e. the directory `testsite` will result in the domain name `testsite.dev`. You only need to create a config.yml if you wish to add additional hosts, use a WP uploads proxy, or override the auto-detected site type.
