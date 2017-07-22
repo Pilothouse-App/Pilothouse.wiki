@@ -11,10 +11,11 @@ With that background information in place, you can proceed to update Pilothouse,
 
 1. Update Pilothouse
    1. Shut down legacy Pilothouse: `pilothouse down`
-   2. If your sites directory is still in the old default location of `pilothouse/sites`, move it to ~/Sites. Note the capitalization of `Sites`; that is important. (You can [change the location of the sites directory](https://github.com/Pilothouse-App/pilothouse/wiki/Configuring-Pilothouse-Settings) if you want, but the important thing is that it's not left inside the old Pilothouse directory, which will be deleted in the next step.)
-   3. After you've moved the sites directory out of the old Pilothouse directory, delete the old Pilothouse directory from your system. Don't worry, your Docker containers with your site's databases have not been touched.
-   4. Install the new Pilothouse: `npm install -g pilothouse`
-   5. Run `pilothouse up`.
+   2. Remove the Pilothouse path you added to your shell profile when originally installing Pilothouse (probably something like `PATH="${HOME}/path/to/pilothouse/bin:$PATH"`).
+   3. If your sites directory is still in the old default location of `pilothouse/sites`, move it to ~/Sites. Note the capitalization of `Sites`; that is important. (You can have your local sites directory be in [a different location](https://github.com/Pilothouse-App/pilothouse/wiki/Configuring-Pilothouse-Settings) if you want, but the important thing is that it's not left inside the old Pilothouse directory, which will be deleted in the next step.)
+   4. After you've moved the sites directory out of the old Pilothouse directory, delete the old Pilothouse directory from your system. Don't worry, your Docker containers with your site's databases have not been touched.
+   5. Install the new Pilothouse: `npm install -g pilothouse`
+   6. Run `pilothouse up`.
 2. Update your local sites.
    1. Memcached has been replaced with Redis as the object cache backend. See https://github.com/Pilothouse-App/pilothouse/wiki/z%5BDeprecated%5D-Upgrading-from-Memcached-to-Redis for instructions on updating your local sites from Memcached to Redis.
    2. Any site-specific settings, such as WordPress uploads proxy or additional hosts can be defined in a [site-specific configuration file](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Settings).
