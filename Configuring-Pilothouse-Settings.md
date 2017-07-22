@@ -2,7 +2,7 @@ If you wish to override any of the Pilothouse default settings, create a file na
 
 * `default_php_version`: The default PHP version.  
   Default: `7.0`
-* `sites_dir`: The full to the sites directory.  
+* `sites_directory`: The full to the sites directory.  
   Default: `{your user profile directory}/Sites`
 * `wp_default_username`: The default admin account username for new WordPress sites.  
   Default: `admin`
