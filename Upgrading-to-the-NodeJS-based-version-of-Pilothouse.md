@@ -3,7 +3,7 @@ The NodeJS version of Pilothouse is a complete rewrite, with a number of excitin
 First, there are a few notable things you should be aware of:
 1) Pilothouse is now managed by [NPM](https://www.npmjs.com/). Instead of pulling down the latest commits using git from the Pilothouse repo in order to update to a new version, simply run `npm update -g pilothouse`.
 2) All sites now have SSL support automatically available out-of-the-box. You no longer need to generate an SSL certificate on a per-site basis.
-3) All site's Nginx configurations are now generated dynamically for each local site. While you shouldn't normally need to override the auto-generated config, [advanced users can if desired](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Nginx-Configuration).
+3) All site's Nginx configurations are now generated dynamically for each local site. While you shouldn't normally need to override the auto-generated config, [advanced users can do so if desired](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Nginx-Configuration).
 4) All site-specific settings, such as the [config.yml settings file](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Settings) or the site-specific nginx override config file are now contained in the site's root directory.
 2) The Pilothouse service configuration directory is now `~/.pilothouse`. Any [configuration file overrides](https://github.com/Pilothouse-App/pilothouse/wiki/How-to-Override-Configuration-Files) should be placed there.
 
@@ -18,4 +18,4 @@ With that background information in place, you can proceed to update Pilothouse,
    6. Run `pilothouse up`.
 2. Update your local sites.
    1. Memcached has been replaced with Redis as the object cache backend. See https://github.com/Pilothouse-App/pilothouse/wiki/z%5BDeprecated%5D-Upgrading-from-Memcached-to-Redis for instructions on updating your local sites from Memcached to Redis.
-   2. Any site-specific settings, such as WordPress uploads proxy or additional hosts can be defined in a [site-specific configuration file](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Settings).
+   2. Any site-specific settings, such as WordPress uploads proxy or additional hosts which were previously located in the Nginx config should be defined in a [site-specific configuration file](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Settings).
