@@ -1,0 +1,1 @@
+phpMyAdmin can be accessed at http://localhost:8080/. There is no login required.
