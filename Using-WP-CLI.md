@@ -10,7 +10,8 @@ To run a WP-CLI command with Xdebug enabled, add the `--xdebug` flag to your com
 wp command-to-run --flags --xdebug
 ```
 
-To change the PHP version used for the command, add the `--php` flag, specifying the PHP version like so:
+WP-CLI will be run using the version of PHP defined in the [site-specific configuration file](https://github.com/Pilothouse-App/pilothouse/wiki/Customizing-a-Local-Site's-Settings), or the global PHP default if no site-specific configuration exists.
+To override the default PHP version, add the `--php` flag, specifying the PHP version like so:
 ```
 wp command-to-run --flags --php=5.6
 ```
