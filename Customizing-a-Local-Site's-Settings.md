@@ -1,6 +1,7 @@
 All site-specific settings are defined in a config.yml file placed in the site's root directory (alongside the `htdocs` directory). This is a [YAML](https://en.wikipedia.org/wiki/YAML) file.
 
 The following settings can be changed:
+* `default_php_version`: The site-specific default PHP version. Will use the global default if not defined here.
 * `type`: The type of site (`laravel`, `php`, or `wordpress`). Normally this parameter is auto-detected and should need to be changed, but you can set it here if you need to.
 * `hosts`: The hosts that should resolve to this local site. Note that this is an array, so format accordingly. You can add as many hosts as needed, for instance for a WordPress multisite install with multiple subsites. Note that wildcard characters are not supported; all entries need to be valid hosts file entries.
 * `wp_uploads_proxy_url`: If you want your local WordPress uploads directory to be proxied to a live site for files that do not exist locally, set the live site's URL here.
@@ -8,6 +9,7 @@ The following settings can be changed:
 Here is an example config.yml file for a WordPress multisite with multiple hosts and uploads proxied from a live site:
 ```
 type: wordpress
+default_php_version: 7.1
 hosts:
 - sitename.dev
 - subsite1.sitename.dev
