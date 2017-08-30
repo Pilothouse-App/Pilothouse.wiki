@@ -1,5 +1,5 @@
 
-Configure your IDE with the IDE key `pilothouse`. Make sure path mappings are configured in your IDE to map the site's path on the host to the path in the Docker container, which is `/var/www/html/{sitename}/`.
+Configure your IDE with the IDE key `pilothouse`. Make sure path mappings are configured in your IDE to map the site's path on the host to the path in the Docker container, which is `/var/www/html/sites/{sitename}/`.
 
 Xdebug is not enabled on requests by default, for performance reasons. However, you can easily toggle Xdebug on for a specific domain by setting a cookie named `xdebug` with a value of `on` in your browser. Whenever this cookie is present in the request, Xdebug will be enabled.
 
