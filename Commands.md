@@ -11,12 +11,6 @@
 - `pilothouse create [site]`: Creates a new local site.
 - `pilothouse delete [site]`: Deletes an existing local site.
 
-## Third-party Software Commands
-
-- `artisan [command]`: Runs Laravel Artisan in the Docker container against the current site.
-- `composer [command]`: Runs a Composer command in the Docker container against the current site.
-- `wp [command]`: Runs a WP-CLI command in the Docker container against the current site.
-
 ## Utility Commands
 
 - `pilothouse compose [command]`: Runs a [Docker Compose](https://docs.docker.com/compose/) command against the stack.
