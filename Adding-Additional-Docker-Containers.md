@@ -12,11 +12,20 @@ For example, let's add an Elasticsearch service to our stack. Here is what your 
 
 ```
 version: '2'
+
 services:
   elasticsearch:
-    image: "elasticsearch:5.3-alpine"
+    image: docker.elastic.co/elasticsearch/elasticsearch:5.2.0
+    ports:
+      - 9200:9200
+    volumes:
+      - esdata:/usr/share/elasticsearch/data
+
+volumes:
+  esdata:
+      driver: local
 ```
 
-This tells Docker to add a new container to the stack based on the ElasticSearch 5.3 Alpine image. Run `pilothouse restart` to activate the new configuration, and download and start the new container.
+This tells Docker to add a new container to the stack based on the Elasticsearch 5.2 image, using persistent storage. Run `pilothouse restart` to download and start the new container.
 
 You can then access the new container's service from any of the other containers by using the service name from the configuration file, which in this example is simply `elasticsearch`.
