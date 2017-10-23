@@ -28,4 +28,6 @@ volumes:
 
 This tells Docker to add a new container to the stack based on the Elasticsearch 5.2 image, using persistent storage. Run `pilothouse restart` to download and start the new container.
 
+Note: The Elasticsearch container requires a significant amount of RAM to be available. If your Elasticsearch container fails to start with `Exit 137` showing as the state when running `pilothouse compose ps`, increase the amount of RAM allocated to Docker in the Docker settings.
+
 You can then access the new container's service from any of the other containers by using the service name from the configuration file, which in this example is simply `elasticsearch`.
