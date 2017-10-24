@@ -1,3 +1,3 @@
-- `artisan [command]`: Runs Laravel Artisan in the Docker container against the current site.
-- `composer [command]`: Runs a Composer command in the Docker container against the current site.
-- `wp [command]`: Runs a WP-CLI command in the Docker container against the current site.
+- `pilothouse artisan [command]`: Runs Laravel Artisan in the Docker container against the current site.
+- `pilothouse composer [command]`: Runs a Composer command in the Docker container against the current site.
+- `pilothouse wp [command]`: Runs a WP-CLI command in the Docker container against the current site.
