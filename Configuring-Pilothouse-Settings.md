@@ -2,6 +2,7 @@ If you wish to override any of the Pilothouse default settings, create a file na
 
 * `default_php_version`: The default PHP version.  
   Default: `7.0`
+* `php_images_local_path`: If you want to build the [Pilothouse PHP Docker Images](https://github.com/Pilothouse-App/docker-image-php) locally, define the local path to the repo here. Otherwise the images from [Docker Cloud](https://hub.docker.com/r/pilothouseapp/php/) will be used instead.
 * `sites_directory`: The full path to the sites directory (make sure that you use `/Users/{username}` instead of `~` for your home directory).  
   Default: `{your user profile directory}/Sites`
 * `wp_default_username`: The default admin account username for new WordPress sites.  
