@@ -2,6 +2,7 @@ Pilothouse supports all versions of PHP currently supported by the PHP maintaine
 * 5.6
 * 7.0
 * 7.1
+* 7.2
 
 The global default PHP version is 7.0, which will be used if no flags are present, or if no site-specific PHP version is defined. You can [change the global default PHP version](https://github.com/Pilothouse-App/pilothouse/wiki/Configuring-Pilothouse-Settings) if you wish.
 
@@ -34,6 +35,11 @@ javascript:(function(){document.cookie='php=7.0;path=/;';})()
 Use PHP 7.1
 ```
 javascript:(function(){document.cookie='php=7.1;path=/;';})()
+```
+
+Use PHP 7.2
+```
+javascript:(function(){document.cookie='php=7.2;path=/;';})()
 ```
 
 In summary, the process for determining which PHP version is used for a request uses the following hierarchy:
